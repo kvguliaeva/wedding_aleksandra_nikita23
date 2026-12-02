@@ -1,0 +1,17 @@
+Жемчужный декор для приглашения Юлии
+
+Способ: встроенный imagegen; новые изображения с прозрачным фоном.
+Оригинальная прозрачность PNG сохранена.
+
+/Users/ksusa/Desktop/работа/Weddings/happybirthdayshablon/assets/images/pearl-strand.png
+
+Use case: product-mockup.
+Asset type: a transparent decorative pearl necklace image for an elegant Russian birthday invitation website in warm beige and ivory tones.
+Primary request: high-end realistic studio still life of a single long ivory pearl necklace loosely draped in an airy graceful open S-shaped curve, with a few individual pearls near the ends. Delicate rounded freshwater pearls, subtle natural variation, soft nacre iridescence, creamy ivory with muted champagne and blush reflections, beautiful soft highlights and very soft contact shadows. Quiet refined luxury, gentle and feminine, natural daylight, refined jewelry editorial photography. The strand sweeps diagonally from upper left across the frame toward lower right with an open loop, so it can be used as floating corner decoration around text. Isolated necklace and loose pearls only on a genuinely transparent alpha background, crisp cutout with natural semi-transparent shadow. Full strand visible with generous transparent padding, no cropping. No lettering, no numerals, no logos, no watermark, no boxes, no clasp, no metal chains, no flowers, no people, no hands, no black background, no opaque white or beige background. Square composition, polished web asset.
+
+---
+
+/Users/ksusa/Desktop/работа/Weddings/happybirthdayshablon/assets/images/pearl-trio.png
+
+Use case: product-mockup. Asset type: transparent pearl accent for a soft beige luxury birthday invitation website.
+Generate a beautiful realistic jewelry editorial cutout of exactly three loose creamy ivory pearls, arranged in a delicate asymmetrical diagonal cluster: one large softly oval pearl and two smaller round pearls, slightly separated with natural breathing room. Rich luminous nacre, faint champagne, blush and ivory reflections, realistic subtle natural surface detail, soft diffuse studio daylight from upper left, softly feathered subtle contact shadows. Calm, refined, feminine, delicate. Objects isolated on genuinely transparent alpha background, generous transparent padding, full pearls visible. No necklace strand, no hands or people, no fabric, no metal, no text, no watermark, no opaque background. High quality macro still life, neutral warm light, no harsh contrast.

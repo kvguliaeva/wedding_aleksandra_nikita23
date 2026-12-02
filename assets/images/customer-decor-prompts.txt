@@ -1,0 +1,18 @@
+Декор по комментариям заказчицы
+Способ: встроенный imagegen, новые изображения с прозрачным фоном.
+
+Файл: /Users/ksusa/Desktop/работа/Weddings/happybirthdayshablon/assets/images/evening-couple.png
+Промпт:
+Use case: stylized-concept.
+Asset type: a transparent decorative fashion illustration for an elegant beige-and-pearl birthday invitation website.
+Create a refined faceless silhouette illustration of an adult woman in a flowing full-length evening gown and an adult man in an elegant evening suit standing side by side. Full figures, relaxed graceful poses. The woman wears a tiny pearl necklace, her gown has delicate flowing folds. The man has a softly tailored warm taupe jacket and trousers with an ivory shirt. This is a birthday evening dress-code illustration, NOT a wedding: no veil, no bouquet, no bridal symbols, no kissing.
+Style: beautifully crafted minimal fashion illustration with a soft embossed paper / sculptural bas-relief feel, graceful thin champagne-bronze contours, warm caramel-taupe and ivory tonal surfaces. Clear elegant silhouettes, no portrait facial details. Enough mid-tone definition to read well on a pale beige background. Delicate and luxurious, understated, not cartoonish. Whole pair in a square composition with generous transparent padding; visible from head to toe without cropping.
+Background: genuinely transparent alpha, isolated figures with very soft subtle shadows only. No opaque paper rectangle, no scenery or backdrop, no text, no labels, no logos, no watermark, no black shapes. Restrained ivory, champagne and warm golden-brown palette.
+
+Файл: /Users/ksusa/Desktop/работа/Weddings/happybirthdayshablon/assets/images/pearl-gifts.png
+Промпт:
+Use case: product-mockup.
+Asset type: transparent decorative gift still life for an elegant beige-and-pearl birthday invitation website.
+Create an exquisite realistic studio still life of two beautifully wrapped birthday gift boxes: a larger square ivory box and a smaller champagne-beige box slightly offset beside and above it, with generous soft ivory satin ribbon bows. A graceful small strand of creamy lustrous pearls drapes naturally around the boxes, with a few loose pearls at their base. Beautiful nacre, subtle champagne and blush reflections; delicate paper texture and satin ribbon folds.
+Warm soft daylight, refined jewelry/editorial styling, gentle feminine luxury. Ivory, champagne, muted caramel-gold details. The composition is airy and balanced, all boxes, bows and pearls fully visible with generous transparent padding. Square composition.
+Genuinely transparent alpha background and very soft contact shadows only. No opaque background, no table or floor, no people, no hands, no words, no lettering, no logos, no watermark, no red, no Christmas decorations, no flowers, no price tags.

@@ -1,0 +1,16 @@
+Печать ЮЭ для приглашения Юлии Эдуардовны
+
+Способ: встроенный imagegen, редактирование референса и отдельное изменение цвета по уточнению пользователя.
+Финальный файл: /Users/ksusa/Desktop/работа/Weddings/happybirthdayshablon/assets/images/opener-seal-yue-gold.png
+Референс: https://birthday-invitation.github.io/happybirthdayinna/assets/images/opener-seal-monogram.png
+Панели раскрытия: тот же сайт пользователя, opener-left.webp и opener-right.webp.
+
+Промпт монограммы:
+Edit the supplied wax seal image for a refined birthday invitation website.
+Keep the same single circular wax seal, organic imperfect rim, raised inner circular border, front-facing orientation, realistic wax surface texture, soft highlights, subtle shadows, centered composition, and fully transparent alpha background.
+Replace the existing central monogram COMPLETELY with exactly two elegant, clearly readable uppercase CYRILLIC Russian initials: "ЮЭ". The first letter is Cyrillic Ю (U+042E), the second is Cyrillic Э (U+042D). Do not use Latin U, E, IO or any other characters. Use a graceful classic high-contrast serif monogram, the Ю on the left and the Э on the right, lightly overlapping or interlaced but each letter unmistakable. The letters are embossed in the wax, realistic raised dimensional lettering of the same material, delicate restrained flourishes. Remove every trace of the previous initials.
+Recolor the pink wax to a very light warm champagne beige with a subtle creamy pearlescent sheen, suitable for an ivory, beige and pearl invitation. Natural soft studio lighting, tonal and refined, not metallic gold, not brown, not pink. No extra decorations, no pearls added, no words, no watermark, no new objects, no opaque background. Preserve real transparency around the seal and its soft shadow.
+
+Промпт финального золотисто-коричневого цвета:
+Edit this exact seal image: change ONLY its color and material tint. Recolor the pale cream wax seal to a rich warm golden-brown antique champagne bronze, elegant muted caramel-gold with medium brown warm shadows and soft golden highlights. It should be noticeably gold-brown, not ivory or white, not pink, not bright yellow. Luxurious satin pearlescent sealing wax with a subtle bronze gold shimmer, not glitter.
+Preserve the exact correct CYRILLIC monogram "ЮЭ", its letterforms, positions, embossing, all surface details, the circular inset and organic imperfect rim, front-facing orientation, size, and framing. Do not change or add letters. Keep the existing fully transparent alpha background and subtle soft shadow. No new objects, no opaque background, no text added.
